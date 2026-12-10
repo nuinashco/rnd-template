@@ -3,6 +3,7 @@ paths:
   - "tests/**/*.py"
   - "src/**/config.py"
   - "src/**/base.py"
+  - "src/**/_base.py"
 ---
 
 # Invariant tests
